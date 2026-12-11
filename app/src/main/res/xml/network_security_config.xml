@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- L'API original és HTTP. Excepció limitada a aquest servei. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">api.open-notify.org</domain>
+    </domain-config>
+</network-security-config>
